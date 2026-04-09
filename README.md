@@ -8,3 +8,9 @@
 
 ## Ejecución de la aplicación 
 ![Ejecución de la aplicación](./docs/o-imagen3.png)
+
+## Creación de primera aplicación 
+![Creación de primera aplicación](./docs/o-imagen4.png)
+
+## Administrador de entidades
+![Administrador de entidades](./docs/o-imagen5.png)
