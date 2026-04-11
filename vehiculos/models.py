@@ -8,13 +8,12 @@ class Dueno(models.Model):
     def __str__(self):
         return self.nombre
 
-
 # Entidad 1: Vehículos (relacionado con dueño)
 class Vehiculo(models.Model):
     marca = models.CharField(max_length=50)
     modelo = models.CharField(max_length=50)
-    anio = models.IntegerField()
-    dueno = models.ForeignKey(Dueno, on_delete=models.CASCADE)
+    annio = models.IntegerField() # Cambiado de 'anio' para evitar caracteres especiales
+    dueno = models.ForeignKey(Dueno, on_delete=models.CASCADE, related_name='vehiculos')
 
     def __str__(self):
         return f"{self.marca} {self.modelo}"
